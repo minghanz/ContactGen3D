@@ -1,0 +1,52 @@
+{
+  "object_info": {
+    "object_name": "Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets",
+    "timestamp": "2025-09-10T05:09:29",
+    "pipeline_version": "edge_mask_v1.0"
+  },
+  "parameters": {
+    "visible_area_mask_ratio": 0.5,
+    "n_samples": 30000,
+    "sample_size": 10,
+    "random_seed": 74,
+    "edge_preference": "random",
+    "add_geometric_shapes": true
+  },
+  "mask_generation": {
+    "success": true,
+    "mask_path": "elev66_azim225_combined_mask.png",
+    "actual_ratio": 0.5,
+    "output_dir": "half_mask_50/Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets"
+  },
+  "classification": {
+    "success": true,
+    "counts": {
+      "visible_foreground": 7326,
+      "visible_background": 7519,
+      "occluded_foreground": 7738,
+      "occluded_background": 7193
+    },
+    "metadata": {
+      "object_name": "Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets",
+      "view_file": "elev68_azim040.png",
+      "mask_file": "elev66_azim225_combined_mask.png",
+      "elevation": 68.63928385494302,
+      "azimuth": 40.48605951789302,
+      "method": "universal_edge_based_mask_classification",
+      "random_seed": 74,
+      "sample_size": 10,
+      "n_samples": 30000,
+      "timestamp": "2025-09-10T05:09:29"
+    }
+  },
+  "generated_files": {
+    "original": "original_elev66_azim225.png",
+    "no_background": "elev66_azim225_no_background.png",
+    "occluded": "elev66_azim225_occluded.png",
+    "masked_original": "elev66_azim225_masked_original.png",
+    "masked_no_background": "elev66_azim225_masked_no_background.png",
+    "combined_mask": "elev66_azim225_combined_mask.png",
+    "classification_data": "Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets_elev68_azim040_data.json",
+    "classification_visualization": "Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets_elev68_azim040_classification.png"
+  }
+}

@@ -1,0 +1,93 @@
+Copyright (c) 2026 Minghan Zhu, Zhiyi Wang, Qihang Sun, Maani Ghaffari, Michael Posa
+
+Redistribution and use for non-commercial purpose in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+4. In the event that redistribution and/or use for commercial purpose in source or binary forms, with or without modification is required, please contact the authors.
+
+
+Third-party components
+
+This repository contains code from the following projects, which remain under
+their own licenses. Copies of these licenses are in the licenses/ directory.
+Paths below also apply to the copies under internal_methods/feature_loss_engine/.
+
+- Amodal3R (https://github.com/Sm0kyWu/Amodal3R)
+  S-Lab License 1.0, non-commercial use only. licenses/Amodal3R.txt
+
+- TRELLIS (https://github.com/microsoft/TRELLIS)
+  MIT License. licenses/TRELLIS.txt
+
+- Gaussian Splatting (https://github.com/graphdeco-inria/gaussian-splatting),
+  Inria GRAPHDECO research group
+  Gaussian-Splatting License, non-commercial research and evaluation use only.
+  Files with the Inria copyright header: amodal3r/renderers/gaussian_render.py,
+  amodal3r/representations/gaussian/general_utils.py, extensions/vox2seq/setup.py.
+  licenses/Gaussian-Splatting.md
+
+- FlexiCubes (https://github.com/nv-tlabs/FlexiCubes), NVIDIA
+  Apache License 2.0. Files with the NVIDIA copyright header:
+  amodal3r/representations/mesh/cube2mesh.py, flexicube.py, tables.py, and
+  amodal3r/renderers/mesh_renderer.py. licenses/FlexiCubes.txt
+
+- DINO (https://github.com/facebookresearch/dino)
+  Apache License 2.0. dit/utils.py. licenses/DINO.txt
+
+- OpenLRM (https://github.com/3DTopia/OpenLRM)
+  Apache License 2.0. CosineWarmupScheduler in lightning/utils.py.
+  licenses/OpenLRM.txt
+
+- PlenOctree (https://github.com/sxyu/plenoctree)
+  BSD 2-Clause License. amodal3r/renderers/sh_utils.py. licenses/PlenOctree.txt
+
+- O-CNN (https://github.com/octree-nn/ocnn-pytorch)
+  MIT License. extensions/vox2seq/vox2seq/pytorch/z_order.py. licenses/O-CNN.txt
+
+- Pointcept (https://github.com/Pointcept/Pointcept) and numpy-hilbert-curve
+  (https://github.com/PrincetonLIPS/numpy-hilbert-curve)
+  MIT License. extensions/vox2seq/vox2seq/pytorch/hilbert.py.
+  licenses/Pointcept.txt, licenses/numpy-hilbert-curve.txt
+
+- GLIDE (https://github.com/openai/glide-text2im)
+  MIT License. Timestep embedding in amodal3r/models/sparse_structure_flow*.py.
+  licenses/GLIDE.txt
+
+- Shap-E (https://github.com/openai/shap-e) and Point-E
+  (https://github.com/openai/point-e)
+  MIT License. Parts of dataset_toolkits/blender_script/render.py.
+  licenses/Shap-E.txt, licenses/Point-E.txt
+
+- BlenderUSDZ (https://github.com/robmcrosby/BlenderUSDZ)
+  GNU General Public License v3.0. dataset_toolkits/blender_script/io_scene_usdz.zip,
+  a separate Blender add-on used only for data preprocessing.
+  licenses/BlenderUSDZ.txt
+
+
+Data
+
+- The demo object renderings under demo/gso/ are derived from Google
+  Scanned Objects
+  (https://research.google/blog/scanned-objects-by-google-research-a-dataset-of-3d-scanned-common-household-items/),
+  released under the Creative Commons Attribution 4.0 International License
+  (CC BY 4.0).
+
+
+Pretrained models and dependencies
+
+The following are not included in this repository. They are downloaded or
+installed separately and are under their own licenses:
+
+- Amodal3R weights (https://huggingface.co/Sm0kyWu/Amodal3R): CC BY 4.0.
+- TRELLIS-image-large weights (https://huggingface.co/microsoft/TRELLIS-image-large): MIT License.
+- DINOv2 (https://github.com/facebookresearch/dinov2): Apache License 2.0.
+- nvdiffrast (https://github.com/NVlabs/nvdiffrast): NVIDIA Source Code License,
+  non-commercial research and evaluation use only.
+- diff-gaussian-rasterization (https://github.com/graphdeco-inria/diff-gaussian-rasterization):
+  Gaussian-Splatting License, non-commercial research and evaluation use only.

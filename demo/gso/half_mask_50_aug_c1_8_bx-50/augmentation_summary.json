@@ -1,0 +1,29 @@
+{
+  "input_dir": "demo/gso/half_mask_50",
+  "output_dir": "demo/gso/half_mask_50_aug_c1_8_bx-50",
+  "transform_method": "visible_center",
+  "visible_center_frame_divisor": 1.8,
+  "visible_center_bias": {
+    "x": -100.0,
+    "y": 0.0
+  },
+  "requested_transform": {
+    "dx": 0.0,
+    "dy": 0.0,
+    "scale": 1.0
+  },
+  "objects": {
+    "Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets": {
+      "success": true,
+      "view": "elev66_azim225",
+      "transform_method": "visible_center",
+      "dx_used": 27.956790123456813,
+      "dy_used": -48.39506172839506,
+      "scale": 1.9753086419753088,
+      "transformed_count": 5,
+      "copied_count": 4
+    }
+  },
+  "success": 1,
+  "failed": 0
+}

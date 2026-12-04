@@ -1,0 +1,42 @@
+{
+  "timesteps": [
+    1.0,
+    0.9705882352941178,
+    0.9374999999999999,
+    0.9,
+    0.8571428571428571,
+    0.8076923076923076,
+    0.75,
+    0.6818181818181819,
+    0.6,
+    0.5,
+    0.3750000000000001,
+    0.21428571428571436
+  ],
+  "num_steps": 12,
+  "metadata": {
+    "guidance_strategy": "sampled_ray",
+    "guidance_mode": "none",
+    "pre_denoising_mode": "interpolate_x0",
+    "num_timesteps": 12,
+    "timestep_range": [
+      0.21428571428571436,
+      1.0
+    ],
+    "log_params": {
+      "guidance_codename": "none-p60deg",
+      "crop_codename": "c_right_2",
+      "cfg_codename": "none-p60deg-c_right_2",
+      "output_name": "Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets/none-p60deg-c_right_2",
+      "obj_name": "Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets",
+      "image_name": "elev66_azim225_occluded.png",
+      "image_path": "datasets_200/gso/half_mask_50/Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets/elev66_azim225_occluded.png",
+      "output_dir": "internal_methods/reference_meshes/none_half/outputs/Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets/none-p60deg-c_right_2"
+    }
+  },
+  "voxel_keys": [
+    "occupied_pred_voxels_world",
+    "occupied_pred_voxels_occ",
+    "slice_pred_voxels_z0"
+  ]
+}

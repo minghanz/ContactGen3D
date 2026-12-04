@@ -1,0 +1,240 @@
+# Multi-Step Guidance Schedule Configuration Examples (Simplified)
+# This file provides YAML-based configuration examples using the new simplified scheduling
+# where you only need to specify key timesteps/steps, and intermediate ones will use the 
+# largest specified step that is <= current step
+
+# =============================================================================
+# Basic Example
+# =============================================================================
+basic:
+  description: "Simple multi-gradient schedule - only specify key steps"
+  schedule:
+  
+    step_0:
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 1.0
+      
+    step_4:
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 1.0
+
+zero:
+  description: "Reference zero guidance schedule"
+  schedule:
+  
+    step_0:
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 0.0
+
+sparkling_sweep_40:
+  description: "from i4_rescaled_n21_hyperx"
+  schedule:
+  
+    step_0:
+      multi_gradient_iterations: 4
+      guidance_strength_multiplier: 1.0
+      
+    step_4:
+      multi_gradient_iterations: 4
+      guidance_strength_multiplier: 2.0
+
+    step_8:
+      multi_gradient_iterations: 4
+      guidance_strength_multiplier: 0.5
+
+pleasant_sweep_56:
+  description: "from i4_rescaled_n21_hyperx"
+  schedule:
+  
+    step_0:
+      recurrent_iterations: 4
+      guidance_strength_multiplier: 0.5
+      
+    step_4:
+      recurrent_iterations: 4
+      guidance_strength_multiplier: 2.0
+
+    step_8:
+      recurrent_iterations: 4
+      guidance_strength_multiplier: 0.5
+
+jelly_sweep_10:
+  description: "from i3_rescaled_n21_gen2"
+  schedule:
+  
+    step_0:
+      recurrent_iterations: 3
+      guidance_strength_multiplier: 0.5
+      
+    step_4:
+      recurrent_iterations: 3
+      guidance_strength_multiplier: 1.0
+
+    step_8:
+      recurrent_iterations: 3
+      guidance_strength_multiplier: 0.2
+      
+jelly_sweep_fast:
+  description: "from i3_rescaled_n21_gen2"
+  schedule:
+  
+    step_0:
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 0.5
+      
+    step_4:
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 1.0
+
+    step_8:
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 0.2
+# =============================================================================
+# Multi-Gradient Example
+# =============================================================================
+multigradient:
+  description: "Simple multi-gradient schedule - only specify key steps"
+  schedule:
+  
+    step_0:
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 1.0
+      
+    step_4:
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 0.1
+
+    step_8:
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 0.0
+# =============================================================================
+# Recurrent Example
+# =============================================================================
+recurrent:
+  description: "Simple recurrent schedule - only specify key steps"
+  schedule:
+    # Phase 1: Coarse guidance (steps 0-15)
+    step_0:
+      recurrent_iterations: 3
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 1.0
+    
+    step_4:
+      recurrent_iterations: 3
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 2.0
+
+    step_8:
+      recurrent_iterations: 1
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 0.5
+recurrent2:
+  description: "Simple recurrent schedule - only specify key steps"
+  schedule:
+    # Phase 1: Coarse guidance (steps 0-15)
+    step_0:
+      recurrent_iterations: 3
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 0.5
+    
+    step_4:
+      recurrent_iterations: 3
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 2.0
+
+    step_8:
+      recurrent_iterations: 1
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 1.0
+# =============================================================================
+# Recurrent Multi-Gradient Example
+# =============================================================================
+recur_multigrad:
+  description: "Recurrent multi-gradient schedule - only specify key steps"
+  schedule:
+    step_0:
+      recurrent_iterations: 3
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 0.5
+    
+    step_4:
+      recurrent_iterations: 2
+      multi_gradient_iterations: 2
+      guidance_strength_multiplier: 0.1
+
+    step_8:
+      recurrent_iterations: 1
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 0.0
+
+mix_sweep_40_46:
+  description: "From drag sweep 2"
+  schedule:
+    step_0:
+      recurrent_iterations: 2
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 2
+    
+    step_4:
+      recurrent_iterations: 2
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 2
+
+    step_8:
+      recurrent_iterations: 2
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 0.3
+
+lemon_sweep_46:
+  description: "From drag sweep 2"
+  schedule:
+    step_0:
+      recurrent_iterations: 2
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 2
+    
+    step_4:
+      recurrent_iterations: 2
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 2
+
+    step_8:
+      recurrent_iterations: 3
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 2
+
+schedule_37:
+  description: "Recurrent multi-gradient schedule from sweeping"
+  schedule:
+    step_0:
+      recurrent_iterations: 1
+      multi_gradient_iterations: 4
+      guidance_strength_multiplier: 1
+
+    step_4:
+      recurrent_iterations: 3
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 1
+
+    step_8:
+      recurrent_iterations: 3
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 0.6
+      
+schedule_112:
+  description: "Recurrent multi-gradient schedule from sweeping"
+  schedule:
+    step_0:
+      recurrent_iterations: 1
+      multi_gradient_iterations: 3
+      guidance_strength_multiplier: 1
+
+    step_4:
+      recurrent_iterations: 3
+      multi_gradient_iterations: 4
+      guidance_strength_multiplier: 1
+
+    step_8:
+      recurrent_iterations: 3
+      multi_gradient_iterations: 1
+      guidance_strength_multiplier: 0.6

@@ -1,0 +1,24 @@
+# Python/cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Local runtime artifacts at the repository root.
+/outputs
+/results/
+/tmp/
+/wandb
+
+# Logs and local OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environments
+.env
+.venv/
+venv/
+env/
